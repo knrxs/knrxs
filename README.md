@@ -4,7 +4,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=knrxs"><img src="https://www.gitskins.com/api/section/hero?username=knrxs&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F307808197%3Fv%3D4" alt="knrxs hero visual" /></a>
 </p>
 
-**kane** · Frontend or full-stack engineer
+**kane** · 
 
 ## Currently learning
 
